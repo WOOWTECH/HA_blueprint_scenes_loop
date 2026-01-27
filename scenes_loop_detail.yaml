@@ -1,0 +1,373 @@
+blueprint:
+  name: 場景循環 - 詳細版
+  description: >
+    透過「虛擬開關」控制場景循環：
+      • 依序執行最多 10 個 Scene，並可為每步獨立設定 transition 與維持秒數  
+      • 支援「時間條件」與「Global Conditions」(Condition Selector)  
+      • 可選擇於每步播放時推送 LINE‑style 通知
+  domain: automation
+  author: WOOW TECH CO., LTD.
+  input:
+    ###################################################################
+    # 基本：Input Boolean 觸發
+    ###################################################################
+    input_boolean_entity:
+      name: 虛擬開關 (Input Boolean)
+      description: 開啟 → 開始循環；關閉 → 停止
+      selector:
+        entity: { filter: { domain: input_boolean } }
+
+    ###################################################################
+    # Scene 1‑10：transition ＋ hold 秒數
+    ###################################################################
+    scene_1:
+      name: 場景1
+      icon: mdi:palette
+      collapsed: true
+      input:
+        transition_time_1:
+          name: transition (秒)
+          default: 5
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+        scene_entity_1:
+          name: 場景1
+          default: []
+          selector: { entity: { filter: { domain: scene } } }
+        hold_time_1:
+          name: 維持時間 (秒)
+          default: 60
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+
+    scene_2:
+      name: 場景2
+      icon: mdi:palette
+      collapsed: true
+      input:
+        transition_time_2:
+          name: transition (秒)
+          default: 5
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+        scene_entity_2:
+          name: 場景2
+          default: []
+          selector: { entity: { filter: { domain: scene } } }
+        hold_time_2:
+          name: 維持時間 (秒)
+          default: 60
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+
+    scene_3:
+      name: 場景3
+      icon: mdi:palette
+      collapsed: true
+      input:
+        transition_time_3:
+          name: transition (秒)
+          default: 5
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+        scene_entity_3:
+          name: 場景3
+          default: []
+          selector: { entity: { filter: { domain: scene } } }
+        hold_time_3:
+          name: 維持時間 (秒)
+          default: 60
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+
+    scene_4:
+      name: 場景4
+      icon: mdi:palette
+      collapsed: true
+      input:
+        transition_time_4:
+          name: transition (秒)
+          default: 5
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+        scene_entity_4:
+          name: 場景4
+          default: []
+          selector: { entity: { filter: { domain: scene } } }
+        hold_time_4:
+          name: 維持時間 (秒)
+          default: 60
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+
+    scene_5:
+      name: 場景5
+      icon: mdi:palette
+      collapsed: true
+      input:
+        transition_time_5:
+          name: transition (秒)
+          default: 5
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+        scene_entity_5:
+          name: 場景5
+          default: []
+          selector: { entity: { filter: { domain: scene } } }
+        hold_time_5:
+          name: 維持時間 (秒)
+          default: 60
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+
+    scene_6:
+      name: 場景6
+      icon: mdi:palette
+      collapsed: true
+      input:
+        transition_time_6:
+          name: transition (秒)
+          default: 5
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+        scene_entity_6:
+          name: 場景6
+          default: []
+          selector: { entity: { filter: { domain: scene } } }
+        hold_time_6:
+          name: 維持時間 (秒)
+          default: 60
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+
+    scene_7:
+      name: 場景7
+      icon: mdi:palette
+      collapsed: true
+      input:
+        transition_time_7:
+          name: transition (秒)
+          default: 5
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+        scene_entity_7:
+          name: 場景7
+          default: []
+          selector: { entity: { filter: { domain: scene } } }
+        hold_time_7:
+          name: 維持時間 (秒)
+          default: 60
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+
+    scene_8:
+      name: 場景8
+      icon: mdi:palette
+      collapsed: true
+      input:
+        transition_time_8:
+          name: transition (秒)
+          default: 5
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+        scene_entity_8:
+          name: 場景8
+          default: []
+          selector: { entity: { filter: { domain: scene } } }
+        hold_time_8:
+          name: 維持時間 (秒)
+          default: 60
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+
+    scene_9:
+      name: 場景9
+      icon: mdi:palette
+      collapsed: true
+      input:
+        transition_time_9:
+          name: transition (秒)
+          default: 5
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+        scene_entity_9:
+          name: 場景9
+          default: []
+          selector: { entity: { filter: { domain: scene } } }
+        hold_time_9:
+          name: 維持時間 (秒)
+          default: 60
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+
+    scene_10:
+      name: 場景10
+      icon: mdi:palette
+      collapsed: true
+      input:
+        transition_time_10:
+          name: transition (秒)
+          default: 5
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+        scene_entity_10:
+          name: 場景10
+          default: []
+          selector: { entity: { filter: { domain: scene } } }
+        hold_time_10:
+          name: 維持時間 (秒)
+          default: 60
+          selector: { number: { mode: slider, min: 0, max: 1800, step: 1 } }
+
+    ###################################################################
+    # 時間條件 (選填)
+    ###################################################################
+    condition_time:
+      name: 執行時間 (選填)
+      icon: mdi:clock-time-five-outline
+      collapsed: true
+      input:
+        after_this_time:
+          name: 開始時間
+          default: "00:00:00"
+          selector: { time: {} }
+        before_this_time:
+          name: 結束時間
+          default: "23:59:59"
+          selector: { time: {} }
+        condition_weekday:
+          name: 生效星期
+          default: [mon, tue, wed, thu, fri, sat, sun]
+          selector:
+            select:
+              multiple: true
+              mode: list
+              options:
+                - { label: 週一, value: mon }
+                - { label: 週二, value: tue }
+                - { label: 週三, value: wed }
+                - { label: 週四, value: thu }
+                - { label: 週五, value: fri }
+                - { label: 週六, value: sat }
+                - { label: 週日, value: sun }
+
+    ###################################################################
+    # Global Conditions (選填)
+    ###################################################################
+    global_conditions_settings:
+      name: Global Conditions (選填)
+      icon: mdi:earth
+      collapsed: true
+      input:
+        global_conditions:
+          name: Global Conditions
+          description: 需全部符合才執行；留空不檢查
+          default: []
+          selector: { condition: {} }
+
+    ###################################################################
+    # LINE‑style 通知 (選填)
+    ###################################################################
+    line_notify:
+      name: 通知設定 (選填)
+      icon: mdi:cellphone-message
+      collapsed: true
+      input:
+        send_line_notify:
+          name: 是否傳送通知
+          default: n
+          selector:
+            select:
+              options:
+                - { label: 是, value: y }
+                - { label: 否, value: n }
+        notify_title:
+          name: 通知標題
+          default: ""
+          selector: { text: {} }
+        notify_message:
+          name: 通知內容 (可寫 Jinja)
+          default: ""
+          selector: { text: {} }
+
+# ─────────────────── 變數 ───────────────────
+variables:
+  _boolean: !input input_boolean_entity
+  _send_notify: !input send_line_notify
+  _notify_title: !input notify_title
+  _notify_msg: !input notify_message
+  _exec_log: []
+
+  transition_time_list:
+    - !input transition_time_1
+    - !input transition_time_2
+    - !input transition_time_3
+    - !input transition_time_4
+    - !input transition_time_5
+    - !input transition_time_6
+    - !input transition_time_7
+    - !input transition_time_8
+    - !input transition_time_9
+    - !input transition_time_10
+  scene_entity_list:
+    - !input scene_entity_1
+    - !input scene_entity_2
+    - !input scene_entity_3
+    - !input scene_entity_4
+    - !input scene_entity_5
+    - !input scene_entity_6
+    - !input scene_entity_7
+    - !input scene_entity_8
+    - !input scene_entity_9
+    - !input scene_entity_10
+  hold_time_list:
+    - !input hold_time_1
+    - !input hold_time_2
+    - !input hold_time_3
+    - !input hold_time_4
+    - !input hold_time_5
+    - !input hold_time_6
+    - !input hold_time_7
+    - !input hold_time_8
+    - !input hold_time_9
+    - !input hold_time_10
+
+# ─────────────────── 觸發 ───────────────────
+trigger:
+  - platform: state
+    entity_id: !input input_boolean_entity
+    from: "off"
+    to: "on"
+
+# ─────────────────── 動作 ───────────────────
+action:
+  # 時間 & Global Condition 檢查
+  - condition: time
+    after: !input after_this_time
+    before: !input before_this_time
+    weekday: !input condition_weekday
+  - condition: !input global_conditions
+
+  # 只要開關保持 ON，就一直循環播放場景
+  - repeat:
+      while:
+        - condition: state
+          entity_id: !input input_boolean_entity
+          state: "on"
+      sequence:
+        - repeat:
+            count: 10
+            sequence:
+              - condition: state
+                entity_id: !input input_boolean_entity
+                state: "on"
+              - variables:
+                  _idx: "{{ repeat.index - 1 }}"
+                  _transition: "{{ transition_time_list[_idx] | int }}"
+                  _scene: "{{ scene_entity_list[_idx] }}"
+                  _hold: "{{ hold_time_list[_idx] | int }}"
+              - if: "{{ _scene | length > 0 }}"
+                then:
+                  - service: scene.turn_on
+                    data:
+                      entity_id: "{{ _scene }}"
+                      transition: "{{ _transition }}"
+                  - variables:
+                      _exec_log: "{{ _exec_log + [_scene] }}"
+                  - delay: "{{ _hold }}"
+                  # 單步通知（選填）
+                  - if: "{{ _send_notify == 'y' }}"
+                    then:
+                      - service: notify.persistent_notification
+                        data:
+                          title: "{{ _notify_title | default('Scene Loop 執行中', true) }}"
+                          message: >
+                            {% if _notify_msg %}
+                              {{ _notify_msg }}
+                            {% else %}
+                              已切換至 {{ state_attr(_scene,'friendly_name') or _scene }}
+                            {% endif %}
+
+# ─────────────────── 其他 ───────────────────
+mode: restart
