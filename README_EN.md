@@ -21,7 +21,7 @@ Home Assistant automation blueprint for cycling through multiple scenes.
 ## Installation
 
 ### Method 1: Manual Installation
-1. Copy the YAML file to Home Assistant's `/config/blueprints/automation/` directory
+1. Copy the YAML file to Home Assistant's `/config/blueprints/automation/woowtech` directory
 2. Reload blueprints or restart Home Assistant
 
 ### Method 2: Import via URL
@@ -29,6 +29,14 @@ In Home Assistant UI:
 1. Go to Settings → Automations & Scenes → Blueprints
 2. Click "Import Blueprint"
 3. Enter the blueprint URL
+   - Simple Version:
+     ```
+     https://github.com/WOOWTECH/HA_blueprint_scenes_loop/blob/main/scenes_loop_simple.yaml
+     ```
+   - Detailed Version:
+     ```
+     https://github.com/WOOWTECH/HA_blueprint_scenes_loop/blob/main/scenes_loop_detail.yaml
+     ```
 
 ## Configuration
 
@@ -91,7 +99,3 @@ Use the detailed version to set different hold times and transitions for each sc
 ## Author
 
 WOOW TECH CO., LTD.
-
-## License
-
-This blueprint is licensed under the MIT License.

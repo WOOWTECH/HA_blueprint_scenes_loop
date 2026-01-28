@@ -21,14 +21,22 @@ Home Assistant 自動化藍圖，用於循環播放多個場景。
 ## 安裝方式
 
 ### 方法一：手動安裝
-1. 複製 YAML 檔案到 Home Assistant 的 `/config/blueprints/automation/` 目錄
+1. 複製 YAML 檔案到 Home Assistant 的 `/config/blueprints/automation/woowtech` 目錄
 2. 重新載入藍圖或重啟 Home Assistant
 
 ### 方法二：匯入 URL
 在 Home Assistant UI 中：
 1. 前往 設定 → 自動化與場景 → 藍圖
 2. 點選「匯入藍圖」
-3. 輸入藍圖 URL
+3. 輸入藍圖 URL：
+   - 簡易版：
+     ```
+     https://github.com/WOOWTECH/HA_blueprint_scenes_loop/blob/main/scenes_loop_simple.yaml
+     ```
+   - 詳細版：
+     ```
+     https://github.com/WOOWTECH/HA_blueprint_scenes_loop/blob/main/scenes_loop_detail.yaml
+     ```
 
 ## 設定說明
 
@@ -91,7 +99,3 @@ Home Assistant 自動化藍圖，用於循環播放多個場景。
 ## 作者
 
 WOOW TECH CO., LTD.
-
-## 授權
-
-此藍圖採用 MIT 授權條款。
